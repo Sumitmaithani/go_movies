@@ -1,16 +1,16 @@
-# Go CRUD API
+# Go API
 
 A RESTful API built with Go (Golang) for managing movies. This project demonstrates a complete CRUD (Create, Read, Update, Delete) application using Gin web framework and PostgreSQL database.
 
 ## Features
 
-- ✅ Create new movies
-- ✅ Read all movies or a specific movie by ID
-- ✅ Update existing movies
-- ✅ Delete movies
-- 🔒 PostgreSQL database integration
-- 🚀 Fast and lightweight Gin framework
-- 📦 Environment-based configuration
+- Create new movies
+- Read all movies or a specific movie by ID
+- Update existing movies
+- Delete movies
+- PostgreSQL database integration
+- Fast and lightweight Gin framework
+- Environment-based configuration
 
 ## Tech Stack
 
@@ -252,14 +252,3 @@ go build -o go-crud-api main.go
 go test ./...
 ```
 
-## License
-
-This project is open source and available for learning purposes.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## Author
-
-Sumit Maithani
